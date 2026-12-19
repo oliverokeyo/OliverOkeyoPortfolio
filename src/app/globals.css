@@ -144,15 +144,16 @@
 }
 
 @layer base {
-	* {
-		@apply border-border outline-ring/50;
-	}
-
 	body {
-		@apply bg-background text-foreground;
+		@apply font-primarily bg-portfolio-primary text-white leading-loose;
 	}
-
-	html {
-		@apply font-sans;
+	.h1 {
+		@apply text-[48px] xl:text-[80px] leading-[1.1] font-semibold;
+	}
+	.h2 {
+		@apply text-[36px] xl:text-[48px] leading-[1.1] font-semibold;
+	}
+	.h3 {
+		@apply text-[20px] xl:text-[24px] leading-[1.1] font-semibold;
 	}
 }
