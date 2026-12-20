@@ -157,3 +157,11 @@
 		@apply text-[20px] xl:text-[24px] leading-[1.1] font-semibold;
 	}
 }
+
+/* Custom utilities (v4 way, so variants like group-hover: work with them) */
+@utility text-outline {
+	-webkit-text-stroke: 1px #ffffff;
+}
+@utility text-outline-hover {
+	-webkit-text-stroke: 1px var(--portfolio-accent);
+}
