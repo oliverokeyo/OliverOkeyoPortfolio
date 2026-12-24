@@ -2,40 +2,33 @@
 
 
 import { motion } from 'motion/react'
-import Image from 'next/image'
+import FrameHero from '@/components/FrameHero'
 
-// TODO: Replace photo.png with a photo that has no background
 const Photo = () => {
   return (
     <div className="w-full h-full relative">
         <motion.div
+            className="relative w-[300px] h-[300px] xl:w-[506px] xl:h-[506px]"
             initial={{ opacity: 0}}
             animate={{ 
                 opacity: 1,
                 transition: { delay:2, duration: 0.4, ease: "easeIn" },
             }}
         >
-            {/* Image */}
+            {/* Cursor-following image, inset so it stays inside the ring */}
             <motion.div
             initial={{ opacity: 0}}
             animate={{ 
                 opacity: 1,
                 transition: { delay:2.4, duration: 0.4, ease: "easeInOut" },
             }}
-             className="w-[298px] h-[298px] xl:w-[498px] xl:h-[498px] mix-blend-lighten absolute">
-                <Image
-                src="/assets/photo.png"
-                priority
-                quality={100}
-                fill
-                alt="Oliver Okeyo Onunga"
-                className="object-contain"
-                 />
+             className="absolute inset-[3%] mix-blend-lighten">
+                <FrameHero className="w-full h-full rounded-full" />
             </motion.div>
 
             {/* Circle */}
             <motion.svg
-             className="w-[300px] xl:w-[506px] xl:h-[506px]"
+             className="absolute inset-0 w-full h-full pointer-events-none"
              fill="transparent"
              viewBox="0 0 506 506"
              xmlns="http://www.w3.org/2000/svg"
